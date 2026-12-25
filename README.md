@@ -1,4 +1,4 @@
-                                                          HI,Its Anish👋                                     
+<h1 align="center"> HI, Its Anish👋</h1>                                 
 
 # 💫 About Me:
 🔭 **I'm currently working on:**  <br>Building real-world web applications platform.<br><br>👯 **I'm looking to collaborate on:**  <br>Open-source projects, web development projects, and innovative ideas that solve real-world problems.<br><br>💛 **I'm looking for help with:**  <br>Improving my backend development skills, writing clean and scalable code, and learning industry best practices.<br><br>🌱 **I'm currently learning:**  <br>React.js, JavaScript, PHP, MySQL, Tailwind CSS, and full-stack development.<br><br>💬 **Ask me about:**  <br>JavaScript, React.js, PHP, HTML, CSS, MySQL, and my journey of becoming a software developer.<br><br>⚡ **Fun fact:**  <br>I'm a person who believes that once I decide to achieve something, I won't stop until I make it happen. I believe consistency, discipline, and hard work can turn any goal into reality.<br><br>### 🚀 My Developer Mindset<br><br>I'm not here just to write code; I'm here to build solutions, solve problems, and continuously improve.<br><br>I believe in learning by building, growing through challenges, and turning ideas into reality.<br><br>**I may not know everything today, but I'm determined to learn whatever it takes to achieve tomorrow's goals.**
@@ -11,10 +11,5 @@
 ![](https://streak-stats.demolab.com/?user=Anish-Chaudhary-co&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Anish-Chaudhary-co&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Anish-Chaudhary-co&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Anish-Chaudhary-co&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
